@@ -29,7 +29,19 @@
 - Website: https://www.itsahmarketing.com/
 
 ## Pages
-- [Home](https://www.itsahmarketing.com/): services, process, FAQ, contact
-- [English version](https://www.itsahmarketing.com/en/): same content in English
-- [News](https://www.itsahmarketing.com/news.html): latest posts and marketing tips (Bangla)
+- [Home](https://www.itsahmarketing.com/): overview, services, pricing, latest tips
+- [Services](https://www.itsahmarketing.com/services/): one page per service
+  - [Facebook page management](https://www.itsahmarketing.com/services/social-media.html)
+  - [Facebook and Instagram ads](https://www.itsahmarketing.com/services/meta-ads.html)
+  - [Websites and online shops](https://www.itsahmarketing.com/services/website.html)
+  - [Logo and branding](https://www.itsahmarketing.com/services/branding.html)
+  - [Reels and short video](https://www.itsahmarketing.com/services/video-reels.html)
+  - [Automation and IT](https://www.itsahmarketing.com/services/automation.html)
+- [Packages and pricing](https://www.itsahmarketing.com/pricing.html)
+- [About us](https://www.itsahmarketing.com/about.html)
+- [Marketing tips](https://www.itsahmarketing.com/news.html): daily marketing tips (Bangla)
+- [FAQ](https://www.itsahmarketing.com/faq.html)
+- [Contact](https://www.itsahmarketing.com/contact.html)
+- [English version](https://www.itsahmarketing.com/en/)
 - [Privacy Policy](https://www.itsahmarketing.com/privacy.html)
+- [Terms](https://www.itsahmarketing.com/terms.html)

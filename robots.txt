@@ -21,3 +21,4 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://www.itsahmarketing.com/sitemap.xml
+Sitemap: https://www.itsahmarketing.com/sitemap-site.xml

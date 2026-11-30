@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["ProfessionalService", "LocalBusiness"],
+      "@id": "https://www.itsahmarketing.com/#business",
+      "name": "AH Marketing Agency",
+      "alternateName": ["এ এইচ মার্কেটিং এজেন্সি", "AH Marketing", "এ এইচ মার্কেটিং"],
+      "description": "Ethical, halal digital marketing agency in Khilkhet, Dhaka, Bangladesh: Facebook page management, Meta ads, websites and e-commerce, logo and branding, video content and IT solutions for small and medium businesses.",
+      "url": "https://www.itsahmarketing.com/",
+      "logo": "https://www.itsahmarketing.com/logo.svg",
+      "image": "https://www.itsahmarketing.com/og.png",
+      "telephone": "+8801644396203",
+      "email": "itsahmarketing@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kha-81/4, Talertek, Khilkhet",
+        "addressLocality": "Dhaka",
+        "postalCode": "1229",
+        "addressCountry": "BD"
+      },
+      "areaServed": [{"@type": "Country", "name": "Bangladesh"}, {"@type": "City", "name": "Dhaka"}],
+      "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59"},
+      "sameAs": ["https://www.facebook.com/itisahmarketing"],
+      "knowsLanguage": ["bn", "en"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital marketing services",
+        "itemListElement": [
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Social media management (Facebook, Instagram, YouTube, LinkedIn)"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Meta (Facebook and Instagram) ads and lead generation"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Website and e-commerce development"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Logo design and branding"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Video, reels and content creation"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Marketing automation and IT solutions"}}
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.itsahmarketing.com/#website",
+      "url": "https://www.itsahmarketing.com/",
+      "name": "AH Marketing Agency",
+      "inLanguage": ["bn-BD", "en"],
+      "publisher": {"@id": "https://www.itsahmarketing.com/#business"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "আপনারা কী কী কাজ করেন?", "acceptedAnswer": {"@type": "Answer", "text": "ফেসবুক পেজ চালানো, ফেসবুক-ইনস্টাগ্রামে অ্যাড, ওয়েবসাইট ও অনলাইন শপ বানানো, লোগো ও ব্র্যান্ডিং, রিল-ভিডিও, আর অটো-পোস্টিংয়ের মতো অটোমেশন।"}},
+        {"@type": "Question", "name": "\"হালাল মার্কেটিং\" মানে কী?", "acceptedAnswer": {"@type": "Answer", "text": "সহজ কথায়: মিথ্যা বলে বিক্রি করাই না। ভুয়া রিভিউ, বানানো অফার, কিংবা ইসলামী মূল্যবোধের সাথে যায় না এমন কিছুর প্রচার আমরা করি না।"}},
+        {"@type": "Question", "name": "অফিস কোথায়? কীভাবে যোগাযোগ করব?", "acceptedAnswer": {"@type": "Answer", "text": "অফিস: খ-৮১/৪, তালেরটেক, খিলক্ষেত, ঢাকা ১২২৯। ফোন ও হোয়াটসঅ্যাপ: +880 1644-396203। ফেসবুক: facebook.com/itisahmarketing।"}},
+        {"@type": "Question", "name": "ঢাকার বাইরে থেকে কাজ করানো যাবে?", "acceptedAnswer": {"@type": "Answer", "text": "যাবে। মিটিং, ফাইল দেওয়া-নেওয়া, পেমেন্ট সবই অনলাইনে হয়। দেশের বাইরের ক্লায়েন্টদের সাথেও কাজ করি।"}},
+        {"@type": "Question", "name": "কাজ শুরুর আগে খরচ জানতে পারব?", "acceptedAnswer": {"@type": "Answer", "text": "অবশ্যই। কী লাগবে জেনে আমরা লিখিত কোটেশন পাঠাই। সেটা দেখে তারপর সিদ্ধান্ত নেবেন।"}}
+      ]
+    }
+  ]
+}
