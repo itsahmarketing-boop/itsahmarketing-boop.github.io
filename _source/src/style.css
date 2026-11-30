@@ -266,3 +266,10 @@ input:focus,select:focus,textarea:focus{border-color:var(--violet);outline:none}
 
 .wa-float{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;background:#128c4a;display:grid;place-items:center;box-shadow:0 10px 26px -8px rgba(18,140,74,.65);z-index:60}
 .wa-float svg{width:30px;height:30px;fill:#fff}
+
+/* হিরোর ডানপাশ: তিনটা কথা */
+.facts{border-left:3px solid var(--violet);padding:6px 0 6px 28px}
+.facts p{font:600 clamp(20px,2vw,24px)/1.35 var(--display);color:var(--ink);margin:0;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts p.addr{font:400 16px/1.6 var(--body);color:var(--sub);border-bottom:0}
+.post.nt p{-webkit-line-clamp:5;color:var(--text)}
+.post.big.nt p{-webkit-line-clamp:8;font-size:19px}

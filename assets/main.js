@@ -47,13 +47,15 @@
   var media=function(p,big){
     if(p.yt) return big?'<iframe loading="lazy" src="https://www.youtube.com/embed/'+esc(p.yt)+'" allowfullscreen></iframe>':'<img loading="lazy" src="https://i.ytimg.com/vi/'+esc(p.yt)+'/hqdefault.jpg" alt="">';
     if(p.img) return '<img loading="lazy" src="/'+esc(String(p.img).replace(/^\//,""))+'" alt="">';
-    return '<div class="ph">'+esc(p.title||"AH Marketing")+'</div>';};
+    return '<div class="ph">'+esc(title(p)||"AH Marketing")+'</div>';};
   var lks=function(p){var h=(p.links||[]).map(function(l){var c=ico(l.name);return '<a class="lk" href="'+esc(l.url)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">'+(c?'<i style="background:'+c[0]+'">'+svg(c)+'</i>':'')+esc(l.name)+'-এ দেখুন</a>';}).join("");return h?'<div class="lks">'+h+'</div>':"";};
+  /* অ্যাপের "নতুন নিয়মিত পোস্ট (সোমবার)" ধরনের শিরোনাম দেখানো হয় না */
+  var title=function(p){var t=String(p.title||"").trim();return(!t||/নিয়মিত পোস্ট|^নতুন পোস্ট/.test(t))?"":t;};
   var all=[],cur="";
   function open(p){
     var u=location.origin+"/news.html#"+p.id, w=document.createElement("div"); w.className="rd";
-    w.innerHTML='<article><button class="x" aria-label="বন্ধ করুন">✕</button>'+((p.img||p.yt)?'<div class="media">'+media(p,true)+'</div>':'')+'<div class="in"><p class="muted" style="font-size:15px;margin:0 0 6px">'+esc(dt(p.date))+'</p><h2>'+esc(p.title||"")+'</h2><div class="txt">'+esc(p.text)+'</div>'+lks(p)
-      +'<div class="share">শেয়ার করুন: <a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(u)+'">Facebook</a><a target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent((p.title||"")+" "+u)+'">WhatsApp</a><button type="button" data-copy>লিংক কপি</button></div></div></article>';
+    w.innerHTML='<article><button class="x" aria-label="বন্ধ করুন">✕</button>'+((p.img||p.yt)?'<div class="media">'+media(p,true)+'</div>':'')+'<div class="in"><p class="muted" style="font-size:15px;margin:0 0 6px">'+esc(dt(p.date))+'</p>'+(title(p)?'<h2>'+esc(title(p))+'</h2>':'')+'<div class="txt">'+esc(p.text)+'</div>'+lks(p)
+      +'<div class="share">শেয়ার করুন: <a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(u)+'">Facebook</a><a target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent((title(p)||"AH Marketing টিপস")+" "+u)+'">WhatsApp</a><button type="button" data-copy>লিংক কপি</button></div></div></article>';
     document.body.appendChild(w); document.body.style.overflow="hidden";
     if(location.pathname.indexOf("news")>-1) history.replaceState(null,"","#"+p.id);
     var esck=function(e){if(e.key==="Escape")close();};
@@ -62,7 +64,7 @@
     w.onclick=function(e){if(e.target===w)close();}; w.querySelector(".x").onclick=close; w.querySelector(".x").focus();
     w.querySelector("[data-copy]").onclick=function(){try{navigator.clipboard.writeText(u);this.textContent="কপি হয়েছে";}catch(e){}};
   }
-  function card(p,i,big){return '<article class="post'+(big?' big':'')+'" data-i="'+i+'" tabindex="0"><div class="media">'+media(p,false)+'</div><div><p class="date">'+esc(dt(p.date))+'</p><h3>'+esc(p.title||"")+'</h3><p>'+esc(p.text)+'</p>'+lks(p)+'</div></article>';}
+  function card(p,i,big){return '<article class="post'+(big?' big':'')+(title(p)?'':' nt')+'" data-i="'+i+'" tabindex="0"><div class="media">'+media(p,false)+'</div><div><p class="date">'+esc(dt(p.date))+'</p>'+(title(p)?'<h3>'+esc(title(p))+'</h3>':'')+'<p>'+esc(p.text)+'</p>'+lks(p)+'</div></article>';}
   function render(){
     var list=all.filter(function(p){return !cur||p.page===cur;}); if(limit) list=list.slice(0,limit);
     if(!list.length){feed.innerHTML='<p class="empty">এখনো কোনো লেখা আসেনি। কাল আবার দেখুন।</p>';return;}
